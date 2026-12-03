@@ -1,6 +1,6 @@
 # SpecStream Web Data Plugin for Claude Code
 
-[![SpecStream DA](https://api.specstream.ai/v1/badge/authority?domain=specstream.ai)](https://specstream.ai/backlinks-api)
+[![SpecStream DA: github.com](https://api.specstream.ai/v1/badge/authority?domain=github.com)](https://specstream.ai/backlinks-api)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-ai.specstream%2Fspecstream%201.4.0-black.svg)](https://specstream.ai/docs/mcp)
 

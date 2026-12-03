@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "specstream": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--from", "specstream-mcp-stdio>=1.2.11", "specstream-mcp-stdio"],
+      "env": {
+        "SPECSTREAM_API_KEY": "${SPECSTREAM_API_KEY}",
+        "SPECSTREAM_MCP_TOOLS": "search,extract,links,dora"
+      }
+    }
+  }
+}

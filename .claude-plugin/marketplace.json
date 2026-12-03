@@ -1,0 +1,28 @@
+{
+  "name": "specstream",
+  "owner": {
+    "name": "SpecStream",
+    "email": "support@specstream.ai"
+  },
+  "metadata": {
+    "description": "SpecStream plugins for Claude Code: live web search, page extraction, backlinks, domain authority and EU DORA vendor data.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "specstream-web-data",
+      "source": "./",
+      "description": "Live web search, Markdown extraction, backlinks, domain authority and EU DORA subprocessor data inside Claude Code, through the SpecStream MCP server.",
+      "version": "1.0.0",
+      "author": {
+        "name": "SpecStream",
+        "url": "https://specstream.ai"
+      },
+      "homepage": "https://specstream.ai/docs/mcp",
+      "repository": "https://github.com/Specstreamai/claude-code-web-data-plugin",
+      "license": "MIT",
+      "category": "development",
+      "keywords": ["web-search", "mcp", "backlinks", "domain-authority", "dora", "extract", "markdown"]
+    }
+  ]
+}

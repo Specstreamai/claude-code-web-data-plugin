@@ -1,0 +1,10 @@
+{
+  "source": "specstream-mcp-stdio 1.2.11 PRESETS and the hosted ?tools= filter",
+  "presets": {
+    "search": ["search_web", "read_pages", "list_web_searches", "get_web_search"],
+    "extract": ["read_pages"],
+    "links": ["check_domain_authority", "get_backlinks", "get_anchor_texts", "get_site_intelligence"],
+    "dora": ["get_dora_subprocessors"]
+  },
+  "plugin_default": "search,extract,links,dora"
+}

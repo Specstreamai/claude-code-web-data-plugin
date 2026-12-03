@@ -1,0 +1,24 @@
+{
+  "name": "specstream-web-data",
+  "version": "1.0.0",
+  "description": "Live web search, Markdown extraction, backlinks, domain authority and EU DORA subprocessor data inside Claude Code, through the SpecStream MCP server.",
+  "author": {
+    "name": "SpecStream",
+    "email": "support@specstream.ai",
+    "url": "https://specstream.ai"
+  },
+  "homepage": "https://specstream.ai/docs/mcp",
+  "repository": "https://github.com/Specstreamai/claude-code-web-data-plugin",
+  "license": "MIT",
+  "keywords": [
+    "web-search",
+    "mcp",
+    "backlinks",
+    "domain-authority",
+    "dora",
+    "extract",
+    "markdown"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://specstream.ai/privacy"
+}
